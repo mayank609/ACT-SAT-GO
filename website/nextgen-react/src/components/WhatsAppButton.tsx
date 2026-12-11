@@ -1,5 +1,6 @@
 import { SITE } from '../site';
-export const WHATSAPP_NUMBER = '918085559439';
+// The US line, the same number shown for calls (user asked 11 Dec; was the Indian number).
+export const WHATSAPP_NUMBER = '19453916179';
 export const WHATSAPP_HREF = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi! I'd like to know more about ACT SAT GO.")}`;
 
 /** Phone (call) link — the same US number shown everywhere on the site. */
